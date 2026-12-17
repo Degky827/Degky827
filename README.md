@@ -291,8 +291,10 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Degky827/Degky827/output/snake.svg" alt="Snake eating my contributions" width="95%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Degky827/Degky827/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/Degky827/Degky827/output/snake-light.svg" alt="Snake eating my contributions" width="95%" />
+</picture>
 
 ---
 
