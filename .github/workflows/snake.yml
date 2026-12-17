@@ -1,22 +1,25 @@
-name: Generate snake
+name: Generate contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # once a day
-  workflow_dispatch:       # lets you run it manually
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
-  snake:
+  generate:
     runs-on: ubuntu-latest
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Degky827
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#7c3aed&color_dots=#eeeeee,#5ffff4,#3fe8d8,#14b8a6,#0d9488
+            dist/snake.svg?color_snake=#8b5cf6&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/snake-light.svg?color_snake=#8b5cf6&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
