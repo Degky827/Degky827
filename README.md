@@ -291,8 +291,7 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/14b8a6/Degky827" alt="Contribution Graph" width="95%" />
-
+<img src="https://raw.githubusercontent.com/Degky827/Degky827/output/snake.svg" alt="Snake eating my contributions" width="95%" />
 </div>
 
 ---
